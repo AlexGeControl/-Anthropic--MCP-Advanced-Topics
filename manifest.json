@@ -1,0 +1,247 @@
+{
+  "platform": "anthropic-skilljar",
+  "course_slug": "model-context-protocol-advanced-topics",
+  "course_url": "https://anthropic.skilljar.com/model-context-protocol-advanced-topics/296349",
+  "notes_key": "mcp_advanced",
+  "compiled_at": "2026-06-07T22:45:08",
+  "note_sections": [
+    "Sampling",
+    "Log and Progress Notitications",
+    "Roots",
+    "JSON Message Types",
+    "The Stdio Transport",
+    "The StreamableHTTP Transport",
+    "StreamableHTTP in Depth",
+    "Stateless HTTP"
+  ],
+  "lessons": [
+    {
+      "index": 1,
+      "id": "296349",
+      "title": "My Profile",
+      "type": "walkthrough",
+      "url": "https://anthropic.skilljar.com/model-context-protocol-advanced-topics/296349",
+      "jw_media_id": null,
+      "youtube_ids": [
+        "UAmKyyZ-b9E",
+        "b-ntWZqHF78",
+        "fVIV-L49eBs",
+        "l9sZFo3TfRo",
+        "kS1MJFZWMq4",
+        "v5IOHK5xFlc",
+        "IypXvHej9eY",
+        "F6dzjaBCBtU"
+      ],
+      "code_snippet_count": 0,
+      "transcript": "01-my-profile.md"
+    },
+    {
+      "index": 2,
+      "id": "296288",
+      "title": "Sampling",
+      "type": "video",
+      "url": "https://anthropic.skilljar.com/model-context-protocol-advanced-topics/296288",
+      "jw_media_id": "9O1zhiax",
+      "youtube_ids": [],
+      "code_snippet_count": 3,
+      "transcript": "02-sampling.md"
+    },
+    {
+      "index": 3,
+      "id": "295172",
+      "title": "Sampling walkthrough",
+      "type": "walkthrough",
+      "url": "https://anthropic.skilljar.com/model-context-protocol-advanced-topics/295172",
+      "jw_media_id": null,
+      "youtube_ids": [
+        "UAmKyyZ-b9E",
+        "b-ntWZqHF78",
+        "fVIV-L49eBs",
+        "l9sZFo3TfRo",
+        "kS1MJFZWMq4",
+        "v5IOHK5xFlc",
+        "IypXvHej9eY",
+        "F6dzjaBCBtU"
+      ],
+      "code_snippet_count": 0,
+      "transcript": "03-sampling-walkthrough.md"
+    },
+    {
+      "index": 4,
+      "id": "296284",
+      "title": "Log and progress notifications",
+      "type": "video",
+      "url": "https://anthropic.skilljar.com/model-context-protocol-advanced-topics/296284",
+      "jw_media_id": "S1NN5gQM",
+      "youtube_ids": [],
+      "code_snippet_count": 2,
+      "transcript": "04-log-and-progress-notifications.md"
+    },
+    {
+      "index": 5,
+      "id": "291036",
+      "title": "Notifications walkthrough",
+      "type": "walkthrough",
+      "url": "https://anthropic.skilljar.com/model-context-protocol-advanced-topics/291036",
+      "jw_media_id": null,
+      "youtube_ids": [
+        "UAmKyyZ-b9E",
+        "b-ntWZqHF78",
+        "fVIV-L49eBs",
+        "l9sZFo3TfRo",
+        "kS1MJFZWMq4",
+        "v5IOHK5xFlc",
+        "IypXvHej9eY",
+        "F6dzjaBCBtU"
+      ],
+      "code_snippet_count": 0,
+      "transcript": "05-notifications-walkthrough.md"
+    },
+    {
+      "index": 6,
+      "id": "296289",
+      "title": "Roots",
+      "type": "video",
+      "url": "https://anthropic.skilljar.com/model-context-protocol-advanced-topics/296289",
+      "jw_media_id": "THAazXK6",
+      "youtube_ids": [],
+      "code_snippet_count": 0,
+      "transcript": "06-roots.md"
+    },
+    {
+      "index": 7,
+      "id": "295839",
+      "title": "Roots walkthrough",
+      "type": "walkthrough",
+      "url": "https://anthropic.skilljar.com/model-context-protocol-advanced-topics/295839",
+      "jw_media_id": null,
+      "youtube_ids": [
+        "UAmKyyZ-b9E",
+        "b-ntWZqHF78",
+        "fVIV-L49eBs",
+        "l9sZFo3TfRo",
+        "kS1MJFZWMq4",
+        "v5IOHK5xFlc",
+        "IypXvHej9eY",
+        "F6dzjaBCBtU"
+      ],
+      "code_snippet_count": 0,
+      "transcript": "07-roots-walkthrough.md"
+    },
+    {
+      "index": 8,
+      "id": "297276",
+      "title": "Survey",
+      "type": "walkthrough",
+      "url": "https://anthropic.skilljar.com/model-context-protocol-advanced-topics/297276",
+      "jw_media_id": null,
+      "youtube_ids": [
+        "UAmKyyZ-b9E",
+        "b-ntWZqHF78",
+        "fVIV-L49eBs",
+        "l9sZFo3TfRo",
+        "kS1MJFZWMq4",
+        "v5IOHK5xFlc",
+        "IypXvHej9eY",
+        "F6dzjaBCBtU"
+      ],
+      "code_snippet_count": 0,
+      "transcript": "08-survey.md"
+    },
+    {
+      "index": 9,
+      "id": "296290",
+      "title": "JSON message types",
+      "type": "video",
+      "url": "https://anthropic.skilljar.com/model-context-protocol-advanced-topics/296290",
+      "jw_media_id": "UaJREBzo",
+      "youtube_ids": [],
+      "code_snippet_count": 0,
+      "transcript": "09-json-message-types.md"
+    },
+    {
+      "index": 10,
+      "id": "296291",
+      "title": "The STDIO transport",
+      "type": "video",
+      "url": "https://anthropic.skilljar.com/model-context-protocol-advanced-topics/296291",
+      "jw_media_id": "cTx3hRiA",
+      "youtube_ids": [],
+      "code_snippet_count": 0,
+      "transcript": "10-the-stdio-transport.md"
+    },
+    {
+      "index": 11,
+      "id": "296287",
+      "title": "The StreamableHTTP transport",
+      "type": "video",
+      "url": "https://anthropic.skilljar.com/model-context-protocol-advanced-topics/296287",
+      "jw_media_id": "G2sDMd5D",
+      "youtube_ids": [],
+      "code_snippet_count": 0,
+      "transcript": "11-the-streamablehttp-transport.md"
+    },
+    {
+      "index": 12,
+      "id": "296286",
+      "title": "StreamableHTTP in depth",
+      "type": "video",
+      "url": "https://anthropic.skilljar.com/model-context-protocol-advanced-topics/296286",
+      "jw_media_id": "8PKjstab",
+      "youtube_ids": [],
+      "code_snippet_count": 0,
+      "transcript": "12-streamablehttp-in-depth.md"
+    },
+    {
+      "index": 13,
+      "id": "296285",
+      "title": "State and the StreamableHTTP transport",
+      "type": "video",
+      "url": "https://anthropic.skilljar.com/model-context-protocol-advanced-topics/296285",
+      "jw_media_id": "HvW2By5D",
+      "youtube_ids": [],
+      "code_snippet_count": 0,
+      "transcript": "13-state-and-the-streamablehttp-transport.md"
+    },
+    {
+      "index": 14,
+      "id": "296301",
+      "title": "Assessment on MCP concepts",
+      "type": "walkthrough",
+      "url": "https://anthropic.skilljar.com/model-context-protocol-advanced-topics/296301",
+      "jw_media_id": null,
+      "youtube_ids": [
+        "UAmKyyZ-b9E",
+        "b-ntWZqHF78",
+        "fVIV-L49eBs",
+        "l9sZFo3TfRo",
+        "kS1MJFZWMq4",
+        "v5IOHK5xFlc",
+        "IypXvHej9eY",
+        "F6dzjaBCBtU"
+      ],
+      "code_snippet_count": 0,
+      "transcript": "14-assessment-on-mcp-concepts.md"
+    },
+    {
+      "index": 15,
+      "id": "296350",
+      "title": "Wrapping up",
+      "type": "walkthrough",
+      "url": "https://anthropic.skilljar.com/model-context-protocol-advanced-topics/296350",
+      "jw_media_id": null,
+      "youtube_ids": [
+        "UAmKyyZ-b9E",
+        "b-ntWZqHF78",
+        "fVIV-L49eBs",
+        "l9sZFo3TfRo",
+        "kS1MJFZWMq4",
+        "v5IOHK5xFlc",
+        "IypXvHej9eY",
+        "F6dzjaBCBtU"
+      ],
+      "code_snippet_count": 0,
+      "transcript": "15-wrapping-up.md"
+    }
+  ]
+}

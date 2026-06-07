@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "advanced-demo": {
+      "command": "uv",
+      "args": ["--directory", ".", "run", "python", "-m", "mcp_advanced", "server"],
+      "transport": "stdio",
+      "roots": []
+    }
+  }
+}

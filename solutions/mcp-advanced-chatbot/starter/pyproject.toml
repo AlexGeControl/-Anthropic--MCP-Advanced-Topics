@@ -1,0 +1,29 @@
+[project]
+name = "mcp-advanced-chatbot"
+version = "0.1.0"
+description = "Advanced MCP chatbot — sampling, notifications, roots, StreamableHTTP"
+requires-python = ">=3.11"
+dependencies = [
+    "anthropic>=0.50",
+    "mcp>=1.9",                   # includes streamable-http client
+    "python-dotenv>=1.0",
+    "pydantic>=2.0",
+    "httpx>=0.27",                # required by mcp streamable-http client
+]
+
+[project.scripts]
+mcp-advanced-client = "mcp_advanced.client:main"
+mcp-advanced-server = "mcp_advanced.server:run_server"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/mcp_advanced"]
+
+[tool.uv]
+dev-dependencies = [
+    "pytest>=8.0",
+    "pytest-asyncio>=0.23",
+]
